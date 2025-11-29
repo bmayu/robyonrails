@@ -1,0 +1,24 @@
+<h1>Lista de Produtos</h1>
+<%= link_to "Adicionar produto", new_produto_path %><br><br>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nome</th>
+      <th>Quantidade</th>
+      <th>Preço</th>
+      <th>Ação</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @produtos.each do |produto| %>
+      <tr>
+        <td><%= link_to produto.nome, produto_path(produto) %></td>
+        <td><%= produto.quantidade || "vazio" %></td>
+        <td>R$ <%= produto.preco ? format('%.2f', produto.preco ) : "0.00"  %></td>
+        <td><%= button_to "Deletar", produto_path(produto), method: :delete %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>

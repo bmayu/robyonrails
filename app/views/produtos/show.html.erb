@@ -1,0 +1,16 @@
+<h1>Detalhes do produto</h1>
+<p>
+  <strong>Nome:</strong>
+  <%= @produto.nome %>
+</p>
+<p>
+  <strong>Quantidade:</strong>
+  <%= @produto.quantidade || "vazio" %>
+</p>
+<p>
+  <strong>Preço:</strong>
+   <span>R$ </span><%= format('%.2f', @produto.preco || 0) %> 
+</p>
+
+<%= link_to 'Editar produto', edit_produto_path(@produto) %>
+<%= link_to 'Voltar para a lista de produtos', :back %>

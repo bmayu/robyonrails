@@ -1,0 +1,19 @@
+<div class="field">
+    <%= form.label :nome %><br>
+    <%= form.text_field :nome %>
+</div>
+
+<div class="field">
+    <%= form.label :quantidade %><br>
+    <%= form.number_field :quantidade %>
+</div>
+
+<div class="field">
+    <%= form.label :preco %><br>
+    <%= form.number_field :preco, step: 0.01 %>
+</div>
+
+<div class="actions">
+    <%= form.submit botao %>
+</div>
+

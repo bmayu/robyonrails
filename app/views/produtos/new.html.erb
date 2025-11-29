@@ -1,0 +1,7 @@
+<h1>Novo Produto</h1>
+
+<%= form_with(model: @produto, url: produtos_path, method: :post) do |form| %>
+
+    <% render 'form', form: form, botao: "Criar produto" %>
+<% end %>
+
